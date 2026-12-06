@@ -1,11 +1,10 @@
-#!url=https://raw.githubusercontent.com/dhungx/modules-shadowrocket/refs/heads/main/locket.module
+#!url=https://raw.githubusercontent.com/chill/modules-shadowrocket/refs/heads/main/locket.module
 #!name=Locket Gold 
 #!desc=Unlock Gold 
-# Telegram: https://t.me/dhungx
-# Instagaram: https://www.instagram.com/only.dohungx_/
+# Telegram: https://t.me/t.me/@share_ioss
 
 [Script]
-# ~ By Dohungx
+# ~ By Chill•Mod
 # ～ Egern transfer to Shadowrocket & Surge & LanceX
 revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://raw.githubusercontent.com/dhungx/modules-shadowrocket/refs/heads/main/js/locket/Locket.js, requires-body=true, max-size=-1, timeout=60
 
